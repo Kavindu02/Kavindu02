@@ -1,5 +1,6 @@
+<!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,100:0f3d2e&height=200&section=header&text=Kavindu%20Rathnayaka&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3d2e,50:00ff41,100:0f3d2e&height=220&section=header&text=Kavindu%20Rathnayaka&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 </div>
 
 <div align=center>
