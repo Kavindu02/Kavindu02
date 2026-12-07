@@ -118,9 +118,7 @@
   <a href="https://www.linkedin.com/in/kavindu-rathnayaka-556762311/">
     <img src="https://img.shields.io/badge/LinkedIn-Kavindu%20Rathnayaka-00ff41?style=for-the-badge&logo=linkedin&logoColor=black"/>
   </a>
-  <a href="mailto:kavindurajitha2002@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-00ff41?style=for-the-badge&logo=gmail&logoColor=black"/>
-  </a>
+  
   <a href="https://www.instagram.com/kavindu.r.r/?hl=en">
     <img src="https://img.shields.io/badge/Instagram-kavindu.r.r-00ff41?style=for-the-badge&logo=instagram&logoColor=black"/>
   </a>
