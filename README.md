@@ -19,17 +19,6 @@
 
 </p>
 
-<td width="50%" align="center">
-  <div align="center">
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="250" alt="Right Side GIF"/>
-</div>
-</td>
-<p align="center">
-  🌱 I’m Currently Learning <b>Web Development</b><br>
-  📫 How to Reach Me : <b>kavindurajitha2002@gmail.com</b>
-</p>
-<br>
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavindu02&layout=compact&theme=chartreuse-dark&count_private=true" alt="Top Langs" />
 </p>
