@@ -28,6 +28,21 @@
   <img src="https://streak-stats.demolab.com?user=Kavindu02&theme=chartreuse-dark&hide_border=true" alt="GitHub Streak" />
 </div>
 
+<!-- Technical Contribution Visualizer & System Telemetry -->
+
+  
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f3d2e,50:00ff41,100:0f3d2e&height=2" width="90%" />
+  <br/><br/>
+  
+  
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="95%" />
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f3d2e,50:00ff41,100:0f3d2e&height=2" width="90%" />
+</div>
+
+
 <h2 style="display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 600;">
   <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif"
        width="30" height="30" alt="Skills Icon">
