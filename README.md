@@ -7,9 +7,12 @@
         <img src="https://raw.githubusercontent.com/AhmedFathyDev/AhmedFathyDev/main/GitHub.gif" alt="GitHub Octocat Logo" height="100">
         <p>Loading</p>
     </div>
-<h2 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF41&center=true&vCenter=true&multiline=false&repeat=true&width=600&lines=Hi+there!+%F0%9F%91%8B+I'm+Kavindu+Rathnayaka;Software+Engineer+%F0%9F%92%BB;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
-</h2>
+
+    
+<!-- Typing Animation -->
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&multiline=false&repeat=true&width=650&lines=Hi+there!+%F0%9F%91%8B+I'm+Kavindu+Rathnayaka;Full-Stack+Web+Developer+%F0%9F%92%BB;Exploring+Modern+Tech+Stacks+%F0%9F%9A%80" alt="Typing SVG" />
+</div>
 
 
 <p align="center" width="150px">Passionate IT Student | Exploring the Boundless World of Technology</p>
@@ -20,13 +23,9 @@
 
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavindu02&layout=compact&theme=chartreuse-dark&count_private=true" alt="Top Langs" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/?username=Kavindu02&show_icons=true&theme=chartreuse-dark&count_private=true" alt="Kavindu's GitHub Stats" />
-</p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Kavindu02&theme=chartreuse-dark&hide_border=true" alt="GitHub Streak" />
+</div>
 
 <h2 style="display: flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 600;">
   <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif"
